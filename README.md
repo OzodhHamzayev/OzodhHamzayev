@@ -25,3 +25,7 @@
   <img src="https://streak-stats.demolab.com?user=GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="github stats" />
+</p>
