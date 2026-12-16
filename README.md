@@ -10,13 +10,14 @@
 <p align="left">
   <a href="https://www.linkedin.com/in/ozod-hamzayev-074b84350/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="linkedin" /></a>
   <a href="https://t.me/leetlog" target="_blank"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="40" alt="telegram" /></a>
-  <a href="https://x.com/ozodhamzayev" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" height="40" alt="x" /></a>
+  <a href="https://x.com/ozodhamzayev" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff" /><img src="https://cdn.simpleicons.org/x/000000" height="40" alt="x" /></picture></a>
 </p>
 
 ### Languages and Tools:
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=go,php,laravel,postgres,mysql,redis,docker,linux,git,github,postman,nginx,js,vscode&perline=14" alt="skills" />
+  <img src="https://raw.githubusercontent.com/gin-gonic/logo/master/color.png" height="48" alt="gin" title="Gin" />
 </p>
 
 ### Stats:
