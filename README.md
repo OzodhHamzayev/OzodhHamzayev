@@ -8,9 +8,9 @@
 ### Connect with me:
 
 <p align="left">
-  <a href="https://linkedin.com/in/LINKEDIN_USERNAME" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="linkedin" /></a>
-  <a href="https://t.me/TELEGRAM_USERNAME" target="_blank"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="40" alt="telegram" /></a>
-  <a href="mailto:EMAIL@example.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="email" /></a>
+  <a href="https://www.linkedin.com/in/ozod-hamzayev-074b84350/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="linkedin" /></a>
+  <a href="https://t.me/leetlog" target="_blank"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="40" alt="telegram" /></a>
+  <a href="https://x.com/ozodhamzayev" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" height="40" alt="x" /></a>
 </p>
 
 ### Languages and Tools:
@@ -26,8 +26,7 @@
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OzodhHamzayev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="170" alt="top languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=OzodhHamzayev&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="github stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=OzodhHamzayev&show_icons=true&theme=tokyonight&hide_border=true" alt="github stats" />
 </p>
 
 <p align="left">
