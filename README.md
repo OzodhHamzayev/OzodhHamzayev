@@ -1,9 +1,8 @@
-<h1 align="center">Hi 👋, I'm Ozod Hamzayev</h1>
+<h1 align="center">Hi, I'm Ozod Hamzayev</h1>
 <h3 align="center">Backend Software Engineer — Go & PHP/Laravel | Tashkent, Uzbekistan</h3>
 
 - 🔭 Currently working as a backend engineer at **Urfysoft**
 - 🌱 Learning Go, system design and AI in depth
-- 💬 Ask me about backend, APIs and databases
 
 ### Connect with me:
 
