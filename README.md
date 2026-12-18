@@ -15,6 +15,9 @@
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=OzodhHamzayev&show_icons=true&theme=tokyonight&hide_border=true" alt="github stats" />
 </p>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=OzodhHamzayev&show_icons=true&theme=tokyonight&hide_border=true&commits_year=2026" alt="github stats" />
+</p>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=OzodhHamzayev&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
